@@ -35,10 +35,6 @@ Copiar código
 
 ## 🚀 Instalación y Ejecución
 
-1. Clona el repositorio:
-```bash
-git clone https://github.com/tu-usuario/bc-reactnative-semana01-proyecto.git
-Instala dependencias:
 
 bash
 Copiar código
